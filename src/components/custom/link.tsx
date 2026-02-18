@@ -1,5 +1,4 @@
 import { CaretRightFilled } from "@ant-design/icons";
-import { useNavigate } from "react-router-dom";
 
 interface LinkNavigateProps {
     content: string;
@@ -8,8 +7,7 @@ interface LinkNavigateProps {
 const LinkNavigate = ({ content}: LinkNavigateProps) => {
 
     return (
-        <p className="linkCustom"
-        >
+        <p className="linkCustom">
             <CaretRightFilled /> {content}
         </p>
     );

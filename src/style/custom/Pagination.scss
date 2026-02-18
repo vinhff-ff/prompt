@@ -1,0 +1,57 @@
+.pagination-custom {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+
+    .ant-pagination {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ant-pagination-item,
+    .ant-pagination-prev,
+    .ant-pagination-next {
+        border-radius: 12px;
+        min-width: 40px;
+        height: 40px;
+        line-height: 40px;
+        border: 2px solid var(--pinkGlobal);
+        background: transparent;
+        transition: all 0.2s ease;
+
+        a {
+            font-weight: 500;
+            font-size: 20px;
+            color: var(--pinkGlobal);
+        }
+
+        &:hover {
+            border-color: #5f0034;
+        }
+    }
+
+    .ant-pagination-item-active {
+        background: var(--pinkGlobal);
+        border: none;
+
+        a {
+            color: #fff;
+            font-weight: 600;
+
+            &:hover {
+                color: white;
+            }
+        }
+    }
+
+    .ant-pagination-prev button,
+    .ant-pagination-next button {
+        color: #fff;
+    }
+
+}
+
+.ant-pagination-item-ellipsis {
+    color: #fff !important;
+}

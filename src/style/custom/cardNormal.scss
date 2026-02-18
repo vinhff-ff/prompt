@@ -6,6 +6,8 @@
     background: black;
     overflow: hidden;
     position: relative;
+    display: flex;
+    flex-direction: column;
 
     &:hover {
         border-color: #988392;
@@ -109,20 +111,23 @@
     }
 }
 
-.footer-card{
+.footer-card {
     display: flex;
     justify-content: space-between;
     padding-top: 10px;
     border-top: 1px solid #333;
 }
-.copy-card{
+
+.copy-card {
     color: var(--pinkGlobal);
     font-weight: 500;
     transition: 0.3 ease;
-    &:active{
+
+    &:active {
         color: pink;
     }
-    &:hover{
+
+    &:hover {
         color: rgb(255, 47, 140);
     }
 }

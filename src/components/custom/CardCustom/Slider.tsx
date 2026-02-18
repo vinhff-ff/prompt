@@ -12,63 +12,72 @@ interface SliderProps {
 const Slider: React.FC<SliderProps> = ({ data, activeSlide: initSlide }) => {
   const [activeSlide, setActiveSlide] = useState<number>(initSlide);
 
+  const total = data.length;
+
+  // ===== VÒNG TRÒN =====
   const next = () => {
-    if (activeSlide < data.length - 1) {
-      setActiveSlide(activeSlide + 1);
-    }
+    setActiveSlide((prev) => (prev + 1) % total);
   };
 
   const prev = () => {
-    if (activeSlide > 0) {
-      setActiveSlide(activeSlide - 1);
-    }
+    setActiveSlide((prev) => (prev - 1 + total) % total);
   };
 
-  const getStyles = (index: number): CSSProperties => {
-    if (activeSlide === index)
-      return {
-        opacity: 1,
-        transform: "translateX(0) translateZ(0) rotateY(0deg)",
-        zIndex: 10,
-      };
-    if (activeSlide - 1 === index)
-      return {
-        opacity: 1,
-        transform: "translateX(-240px) translateZ(-400px) rotateY(35deg)",
-        zIndex: 9,
-      };
-    if (activeSlide + 1 === index)
-      return {
-        opacity: 1,
-        transform: "translateX(240px) translateZ(-400px) rotateY(-35deg)",
-        zIndex: 9,
-      };
-    if (activeSlide - 2 === index)
-      return {
-        opacity: 1,
-        transform: "translateX(-480px) translateZ(-500px) rotateY(35deg)",
-        zIndex: 8,
-      };
-    if (activeSlide + 2 === index)
-      return {
-        opacity: 1,
-        transform: "translateX(480px) translateZ(-500px) rotateY(-35deg)",
-        zIndex: 8,
-      };
-    if (index < activeSlide - 2)
-      return {
-        opacity: 0,
-        transform: "translateX(-480px) translateZ(-500px) rotateY(35deg)",
-        zIndex: 7,
-      };
-    if (index > activeSlide + 2)
-      return {
-        opacity: 0,
-        transform: "translateX(480px) translateZ(-500px) rotateY(-35deg)",
-        zIndex: 7,
-      };
+  // ===== TÍNH KHOẢNG CÁCH VÒNG TRÒN =====
+  const getOffset = (index: number) => {
+    let diff = index - activeSlide;
 
-    return {};
+    if (diff > total / 2) diff -= total;
+    if (diff < -total / 2) diff += total;
+
+    return diff;
+  };
+
+  // ===== STYLE THEO OFFSET =====
+  const getStyles = (index: number): CSSProperties => {
+    const offset = getOffset(index);
+
+    switch (offset) {
+      case 0:
+        return {
+          opacity: 1,
+          transform: "translateX(0) translateZ(0) rotateY(0deg)",
+          zIndex: 10,
+        };
+      case -1:
+        return {
+          opacity: 1,
+          transform: "translateX(-240px) translateZ(-400px) rotateY(35deg)",
+          zIndex: 9,
+        };
+      case 1:
+        return {
+          opacity: 1,
+          transform: "translateX(240px) translateZ(-400px) rotateY(-35deg)",
+          zIndex: 9,
+        };
+      case -2:
+        return {
+          opacity: 1,
+          transform: "translateX(-480px) translateZ(-500px) rotateY(35deg)",
+          zIndex: 8,
+        };
+      case 2:
+        return {
+          opacity: 1,
+          transform: "translateX(480px) translateZ(-500px) rotateY(-35deg)",
+          zIndex: 8,
+        };
+      default:
+        return {
+          opacity: 0,
+          transform:
+            offset < 0
+              ? "translateX(-600px) translateZ(-600px) rotateY(35deg)"
+              : "translateX(600px) translateZ(-600px) rotateY(-35deg)",
+          zIndex: 1,
+        };
+    }
   };
 
   return (
@@ -79,8 +88,8 @@ const Slider: React.FC<SliderProps> = ({ data, activeSlide: initSlide }) => {
             <div
               className="slide"
               style={{
-                background: `#FF616D40`,
-                boxShadow: `0 5px 20px #FF616D4030`,
+                background: "#FF616D40",
+                boxShadow: "0 5px 20px #FF616D4030",
                 ...getStyles(i),
               }}
             >
@@ -90,7 +99,7 @@ const Slider: React.FC<SliderProps> = ({ data, activeSlide: initSlide }) => {
             <div
               className="reflection"
               style={{
-                background: `linear-gradient(to bottom, #FF616D40, transparent)`,
+                background: "linear-gradient(to bottom, #FF616D40, transparent)",
                 ...getStyles(i),
               }}
             />
@@ -108,23 +117,25 @@ const Slider: React.FC<SliderProps> = ({ data, activeSlide: initSlide }) => {
 
 export default Slider;
 
+// ================= CONTENT =================
+
 const SliderContent: React.FC<SliderItem> = ({
   id,
-  img,
+  image_url,
   name,
   topic,
-  prompt,
-  description
+  Prompt,
+  description,
 }) => (
   <div className="sliderContent">
     <CardNormal
       id={id}
-      img={img}
+      img={image_url}
       name={name}
       description={description}
       topic={topic}
-      prompt={prompt}
+      prompt={Prompt}
+      height="371px"
     />
   </div>
 );
-

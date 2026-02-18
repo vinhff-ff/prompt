@@ -1,7 +1,9 @@
 const BaseUrl = {
   Home: `/`,
-  ImgPrompt: `/prompt-sua-anh`,
+  ImgPrompt: `/prompt-tao-anh`,
   TrendingPrompt: `/prompt-trending`,
-  DongGop: `/dong-gop`
+  DongGop: `/dong-gop`,
+  Login: `/login`,
+  Admin: `/admin`
 };
 export default BaseUrl;

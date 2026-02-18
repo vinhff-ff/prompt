@@ -4,7 +4,7 @@ import LinkNavigate from "../link";
 import { useDrawer } from "../Drawer/context";
 import ButtonCustom from "../BtnCustom/btn";
 
-const CardNormal = ({ id, img, name, description, topic, prompt }: any) => {
+const CardNormal = ({ id, img, name, description, topic, prompt, height }: any) => {
   const { openDrawer } = useDrawer();
 
   const handleOpenDetail = () => {
@@ -36,7 +36,7 @@ const CardNormal = ({ id, img, name, description, topic, prompt }: any) => {
   };
 
   return (
-    <div className="card-normal" data-id={id}>
+    <div className="card-normal" data-id={id} style={{height:height}}>
       <div className="card-normal__image">
         <img src={img} alt={name} />
       </div>
@@ -46,7 +46,7 @@ const CardNormal = ({ id, img, name, description, topic, prompt }: any) => {
         <h3 className="card-normal__name">{name}</h3>
         <p className="card-normal__description">{description}</p>
 
-        <div className="footer-card">
+        <div className="footer-card" style={{marginTop:'auto'}}>
           <p className="copy-card">
             <CopyText value={prompt}>
               <p><CopyOutlined /> Sao chép</p>

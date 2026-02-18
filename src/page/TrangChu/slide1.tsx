@@ -8,16 +8,16 @@ const Slide1 = () => {
         <div className="slide-1">
             <div className="slide-1__content">
                 <h1>
-                    <b>Gốc Ảnh</b> kết nối con người với AI
+                    <b>Góc Sống Ảo</b> kho prompt tạo ảnh AI đẹp chỉ trong vài giây
                 </h1>
 
-                <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> khosongao.com là nền tảng sáng tạo hình ảnh bằng AI</p>
-                <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> Tạo, chỉnh sửa và ghép ảnh chỉ với một câu lệnh đơn giản</p>
+                <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> gocsongao.com là nền tảng sáng tạo hình ảnh bằng AI</p>
+                <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> Tạo, chỉnh sửa và ghép ảnh chỉ bằng một lần sao chép</p>
                 <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> Prompt luôn được cập nhật theo xu hướng mới nhất</p>
-                <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> Cá nhân hóa theo khuôn mặt, phong cách và nhu cầu riêng</p>
+                <p><CheckCircleFilled style={{ color: 'var(--pinkGlobal)' }} /> Tạo hình ảnh AI chuẩn khuôn mặt, đúng phong cách</p>
 
                 <div style={{marginTop:'45px'}} >
-                    <ButtonCustom size="md" onClick={() => navigate('/prompt-sua-anh')}>Tạo ảnh</ButtonCustom>
+                    <ButtonCustom size="md" onClick={() => navigate('/prompt-tao-anh')}>Tạo ảnh</ButtonCustom>
                 </div>
             </div>
             <div className="slide-1__image">

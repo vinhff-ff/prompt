@@ -18,18 +18,21 @@ const DongGop = () => {
                 </div>
                 <div className="dongGopCtnContent">
                     <h2>Hướng dẫn đóng góp</h2>
-                    <p>Chúng tôi xây dựng nền tảng này để chia sẻ giá trị thực sự đến cộng đồng.</p>
-                    <p>Mỗi đóng góp của bạn là một bước tiến giúp nội dung ngày càng chất lượng hơn.</p>
-                    <p>Chúng tôi tin rằng tri thức chỉ thực sự có ý nghĩa khi được lan tỏa.</p>
-                    <p>Sự ủng hộ của bạn giúp dự án duy trì, phát triển và cải tiến mỗi ngày.</p>
-                    <p>Cảm ơn bạn đã đồng hành và trở thành một phần của hành trình này.</p>
+                    <p>Chọn bức ảnh bạn muốn tụi mình tạo prompt.</p>
+                    <p>Nhấn vào nút <b>Đóng góp</b>, hệ thống sẽ chuyển bạn sang TikTok.</p>
+                    <p>Tại TikTok, mở mục <b>Tin nhắn</b>.</p>
+                    <p>Gửi bức ảnh đó cho tụi mình qua tin nhắn.</p>
+                    <p>Đợi tụi mình xử lý và đăng ảnh kèm prompt lên website.</p>
+
                     <div>
                         <ButtonCustom onClick={() => handleOpenTiktok()}>Đóng góp</ButtonCustom>
                     </div>
                 </div>
-
             </div>
-            <div><Footer /></div>
+
+            <div>
+                <Footer />
+            </div>
         </div>
     )
 }

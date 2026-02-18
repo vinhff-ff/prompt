@@ -30,12 +30,14 @@ const MenuCustom: React.FC<Props> = ({ menu }) => {
       <Button
         className="custom-menu__hamburger"
         type="text"
-        icon={<MenuOutlined style={{color:'white'}}/>}
+        icon={<MenuOutlined style={{ color: 'white' }} />}
         onClick={toggleDrawer}
       />
 
       <Drawer
-        title="Menu"
+        closable={false}
+        title={null}
+        headerStyle={{ display: "none" }}
         placement="right"
         onClose={toggleDrawer}
         open={drawerVisible}

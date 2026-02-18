@@ -11,7 +11,7 @@ const Slide3 = () => {
                         </div>
                         <div className="feature-item">
                             <div className="icon"></div>
-                            <p>Giúp bạn tạo ra hình ảnh ấn tượng chỉ với một câu lệnh đơn giản</p>
+                            <p>Giúp bạn tạo ra hình ảnh ấn tượng chỉ với một lần sao chép</p>
                         </div>
                         <div className="feature-item">
                             <div className="icon"></div>
@@ -51,7 +51,7 @@ const Slide3 = () => {
                         <div className="decoration top-left"></div>
                         <div className="square-content">
                             <h3>20+</h3>
-                            <p>Phong cách hình ảnh đa dạng, từ anime đến cinematic</p>
+                            <p>Phong cách hình ảnh đa dạng </p>
                         </div>
                         <div className="decoration bottom-right"></div>
                     </div>
