@@ -16,28 +16,20 @@ const Footer = () => {
               <h2>Các website của chúng tôi</h2>
               <div className="footer__website-list">
                 <a
-                  href="https://giasusupham1.com"
+                  href="https://congdongonthi.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer__website-link"
                 >
-                  congdonggiasu.com
+                  Cộng đồng ôn thi 
                 </a>
                 <a
-                  href="https://vnews.vercel.app"
+                  href="https://chiasechuyendi.online"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer__website-link"
                 >
-                  
-                </a>
-                <a
-                  href="https://ducvincfk200.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer__website-link"
-                >
-                  ducvincfk200.com
+                  Chia sẻ chuyến đi
                 </a>
               </div>
             </div>
