@@ -42,7 +42,7 @@ const Slide2: React.FC = () => {
             name={item.name}
             description={item.description}
             topic={item.topic}
-            prompt={item.Prompt}
+            prompt={item.prompt}
           />
         ))}
       </div>
