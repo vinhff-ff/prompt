@@ -64,7 +64,7 @@ const routes: AppRoute[] = [
     component: MainLayout,
     layout: Admin,
     showInMenu: false,
-    private: false,
+    private: true,
   }
 
 ];

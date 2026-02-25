@@ -3,6 +3,6 @@ export interface SliderItem {
   name: string;
   topic: string;
   description: string;
-  Prompt: string;
+  prompt: string;
   image_url: string;
 }

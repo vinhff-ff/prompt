@@ -124,7 +124,7 @@ const SliderContent: React.FC<SliderItem> = ({
   image_url,
   name,
   topic,
-  Prompt,
+  prompt,
   description,
 }) => (
   <div className="sliderContent">
@@ -134,7 +134,7 @@ const SliderContent: React.FC<SliderItem> = ({
       name={name}
       description={description}
       topic={topic}
-      prompt={Prompt}
+      prompt={prompt}
       height="371px"
     />
   </div>
